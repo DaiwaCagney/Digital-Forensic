@@ -63,7 +63,7 @@
 - Host Protected Areas (HPA) and Device Configuration Overlay (DCO) are hidden areas on the hard drives
 - NTFS-based hard disks contain bad clusters in a metadata file such as $BadClus and the MFT entry 8 represents these bad clusters
 - $BadClus is a sparse file that allows attackers to hide unlimited data because they can allocate more clusters to $BadClus to hide more data
-- attackers use DPAs, DCOs, and slack spaces to hide data that are not visible to either the BIOS or OS
+- attackers use HPAs, DCOs, and slack spaces to hide data that are not visible to either the BIOS or OS
 
 ## Alternate Data Streams (ADS)
 - Windows NTFS
@@ -87,4 +87,4 @@
 
 ## Detecting USB Devices
 - `Get-ItemProperty –Path HKLM:\SYSTEM\CurrentControlSet\Enum\USBSTOR\*\*\ | Select FriendlyName`
-- `HKEY_LOCAL_MACHINE\SYSTEM\CurrentCon trolSet\Enum\USBSTOR\Disk&Ven_[VendorN ame]&Prod_[ProductName]&Rev_1.00\[Seri alNo]`
+- `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\USBSTOR\Disk&Ven_[VendorName]&Prod_[ProductName]&Rev_1.00\[SerialNo]`
